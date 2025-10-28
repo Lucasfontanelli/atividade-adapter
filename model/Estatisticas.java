@@ -1,0 +1,14 @@
+package model;
+public class Estatisticas {
+    private int curtidas;
+    private int compartilhamentos;
+    private int comentarios;
+    public Estatisticas(int curtidas, int compartilhamentos, int comentarios) {
+        this.curtidas = curtidas;
+        this.compartilhamentos = compartilhamentos;
+        this.comentarios = comentarios;
+    }
+    public String toString() {
+        return "Curtidas: " + curtidas + ", Compartilhamentos: " + compartilhamentos + ", Comentários: " + comentarios;
+    }
+}
